@@ -1,7 +1,36 @@
+/Temp-Scripts/*
+/Org-Project*/*
+/Sensitive/*
+/Work/*
+/Work-*/*
+/Sql-Queries-Office/*
+/Sql-Queries-Work/*
+/Sql-Queries-Personal/*
+/Sql-Queries-Private/*
+/Sql-Queries-Volatile/*
+/Volatile/*
+/Private/*
+/Private/Private.ssmssqlproj
+/Sensitive/Sensitive.ssmssqlproj
+/Volatile/Volatile.ssmssqlproj
+/Work/Work.ssmssqlproj
+/SQLMonitor/dist/
+/SQLMonitor/dist/*
+/SQLMonitor/build/
+/SQLMonitor/build/*
+/SQLMonitor/*.spec
+/temp-output-*
+/temp-log-*
+*.pyc
+*__pycache__*
+__pycache__/
+Untitled*.ipynb
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
-*$py.class
+*.class
 
 # C extensions
 *.so
@@ -195,7 +224,7 @@ cython_debug/
 .pypirc
 
 # Cursor
-#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
+#  Cursor is an AI-powered code editor.  specifies files/directories to
 #  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
@@ -205,3 +234,4 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
